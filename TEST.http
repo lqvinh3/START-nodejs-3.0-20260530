@@ -1,0 +1,19 @@
+### Kiểm tra server chạy (Trang chủ)
+GET http://localhost:4000/
+
+### Test API Chat
+POST http://localhost:4000/chat-tu-van/chat
+Content-Type: application/json
+
+{
+    "question": "Sản phẩm này giá bao nhiêu?",
+    "sessionId": "session_123"
+}
+
+### Test API Chat (Không có sessionId)
+POST http://localhost:4000/chat-tu-van/chat
+Content-Type: application/json
+
+{
+    "question": "Cho tôi hỏi về thông tin bảo hành"
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Balo Laptop văn phòng Dây đeo có thể tháo rời",
+    "cate_id": 114,
+    "cateName": "Túi xách & Ví",
+    "price": 80000,
+    "feature": "Công nghệ chặn sóng RFID. Khóa số mật mã TSA. Da thuần chay (Vegan Leather). Chip định vị tìm kiếm SmartTag. Vải Canvas chống thấm nước",
+    "create_at": "20260505082533",
+    "update_at": "20260505082533"
+  },
+  {
+    "id": 2,
+    "name": "Đai lưng tập Gym chuyên sâu Lớp lót chống va đập mật độ cao",
+    "cate_id": 113,
+    "cateName": "Dụng cụ thể thao",
+    "price": 320000,
+    "feature": "Điều chỉnh độ dài/cao tùy ý. Kiểu dáng nhỏ gọn dễ mang theo. Hợp kim Titan siêu bền. Họa tiết phản quang ban đêm. Cao su tự nhiên chống trượt",
+    "create_at": "20260505082533",
+    "update_at": "20260505082533"
+  },
+  {
+    "id": 3,
+    "name": "Vali nhà bếp đầu bếp tài ba Cảm biến chuyển động thông minh",
+    "cate_id": 112,
+    "cateName": "Đồ chơi trẻ em",
+    "price": 290000,
+    "feature": "Khả năng gấp gọn tiết kiệm không gian. Cảm biến tự ngắt khi kẹt tay. Bộ tem dán Sticker trang trí. Tích hợp hộp đựng sau khi chơi. Kích thước chống nuốt nghẹn",
+    "create_at": "20260505082533",
+    "update_at": "20260505082533"
+  },
+  {
+    "id": 4,
+    "name": "Máy xay sinh tố Van xả áp suất tự động thông minh",
+    "cate_id": 108,
+    "cateName": "Đồ dùng bếp",
+    "price": 1100000,
+    "feature": "Cảm biến tự ngắt khi quá nhiệt. Vạch chia dung tích chính xác trên thân. Nắp kính cường lực có lỗ thoát khí. Miệng rót chống tràn thông minh. Công nghệ sấy nhiệt PTC diệt khuẩn",
+    "create_at": "20260505082533",
+    "update_at": "20260505082533"
+  },
+  {
+    "id": 5,
+    "name": "Kệ hồ sơ đứng bằng sắt Mực dầu không phai (Archival Ink)",
+    "cate_id": 111,
+    "cateName": "Văn phòng phẩm",
+    "price": 35000,
+    "feature": "Góc sổ bo tròn chống trầy xước. Giấy chống lóa mắt 80gsm. Nhựa PP nguyên sinh bền bỉ. Công nghệ ép lạnh chống quăn giấy. Họa tiết Pastel trẻ trung",
+    "create_at": "20260505082533",
+    "update_at": "20260505082533"
+  },
+  {
+    "id": 6,
+    "name": "Bộ vệ sinh đa năng 7 trong 1 Đèn LED trợ sáng selfie",
+    "cate_id": 110,
+    "cateName": "Phụ kiện điện thoại",
+    "price": 150000,
+    "feature": "Thiết kế siêu mỏng 0.3mm. Dây đeo cổ tay chống rơi. Màng lọc bảo mật chống nhìn trộm. Lớp phủ kháng khuẩn Ion Bạc. Bộ vệ sinh màn hình chuyên dụng",
+    "create_at": "20260505082533",
+    "update_at": "20260505082533"
+  },
+  {
+    "id": 7,
+    "name": "Giày bốt trẻ em Vải dệt Flyknit thoáng khí siêu nhẹ",
+    "cate_id": 106,
+    "cateName": "Giày dép",
+    "price": 850000,
+    "feature": "Túi đựng giày chống thấm đi kèm. Đệm khí Air-sol giảm chấn tối đa. Sợi carbon tăng cường độ bền. Kiểu dáng Slip-on không dây trẻ trung. Mũi nhọn phong cách quý phái",
+    "create_at": "20260505082533",
+    "update_at": "20260505082533"
+  },
+  {
+    "id": 8,
+    "name": "Chì kẻ mày Bảng màu mắt tích hợp gương lớn",
+    "cate_id": 107,
+    "cateName": "Mỹ phẩm",
+    "price": 650000,
+    "feature": "Chiết xuất rau má làm dịu da tức thì. Tích hợp chỉ số chống nắng SPF50+. Túi đựng mỹ phẩm chống thấm nước. Kẹp bấm mi bằng thép không gỉ. Hương liệu tự nhiên không gây nồng",
+    "create_at": "20260505082533",
+    "update_at": "20260505082533"
+  },
+  {
+    "id": 9,
+    "name": "Giày thể thao nam đẹp Túi đựng giày chống thấm đi kèm",
+    "cate_id": 106,
+    "cateName": "Giày dép",
+    "price": 95000,
+    "feature": "Mũi nhọn phong cách quý phái. Lớp lót chống đâm xuyên từ vật nhọn. Hệ thống thắt dây tự động BOA. Dây giày phản quang siêu bền. Sợi carbon tăng cường độ bền",
+    "create_at": "20260505082533",
+    "update_at": "20260505082533"
+  },
+  {
+    "id": 10,
+    "name": "Ấm siêu tốc Vạch chia dung tích chính xác trên thân",
+    "cate_id": 108,
+    "cateName": "Đồ dùng bếp",
+    "price": 95000,
+    "feature": "Nắp kính cường lực có lỗ thoát khí. Vỏ cách nhiệt 3 lớp chống bỏng. Cảm biến tự ngắt khi quá nhiệt. Khóa an toàn trẻ em trên bảng điều khiển. Công nghệ sấy nhiệt PTC diệt khuẩn",
+    "create_at": "20260505082533",
+    "update_at": "20260505082533"
+  }
+]
